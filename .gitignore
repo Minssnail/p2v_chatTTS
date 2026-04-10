@@ -14,7 +14,9 @@
 models/
 checkpoints/
 pretrained/
-asset/
+
+# 资源目录
+outputs/
 
 # Python 缓存
 __pycache__/
@@ -33,4 +35,4 @@ ENV/
 *.tar.gz
 *.ppt
 *.pptx
-
+*.png
